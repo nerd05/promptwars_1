@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GRIP</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--fg:#1c1c1c;--mute:#6f6f6f;--line:#e8e8e8;--acc:#2b4cff;--ok:#1f7a4d;--bad:#b3261e;color-scheme:light;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#151515;--fg:#ececec;--mute:#9a9a9a;--line:#2a2a2a;--acc:#8ea0ff;--ok:#5fcf97;--bad:#ff8a80;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#151515;--fg:#ececec;--mute:#9a9a9a;--line:#2a2a2a;--acc:#8ea0ff;--ok:#5fcf97;--bad:#ff8a80;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.55 "Instrument Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+.shell{display:grid;grid-template-columns:200px 1fr;min-height:100vh}
+nav{padding:32px 24px;position:sticky;top:env(safe-area-inset-top,0px);align-self:start;height:100vh}
+nav b{font:500 22px "Newsreader",serif;display:block;margin-bottom:40px;letter-spacing:.02em}
+nav a{display:block;padding:6px 0;color:var(--mute);text-decoration:none}
+nav a:hover{color:var(--fg)}
+nav a[aria-current]{color:var(--fg);font-weight:600}
+nav button{margin-top:32px}
+main{padding:32px 40px 96px;max-width:960px;width:100%}
+h1{font:400 34px/1.15 "Newsreader",serif;margin:0 0 8px}
+h2{font:500 15px "Instrument Sans",sans-serif;margin:48px 0 12px}
+p.sub{color:var(--mute);margin:0 0 40px;max-width:60ch}
+.stats{display:flex;gap:48px;flex-wrap:wrap;margin-bottom:8px}
+.stat .n{font:400 44px/1 "Newsreader",serif}
+.stat .l{color:var(--mute);font-size:13px;margin-top:6px}
+.stat.hero .n{color:var(--acc)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{font-weight:500;color:var(--mute);text-align:left;padding:8px 12px 8px 0;border-bottom:1px solid var(--line)}
+td{padding:12px 12px 12px 0;border-bottom:1px solid var(--line);vertical-align:top}
+tr.row{cursor:pointer}
+tr.row:hover td{background:color-mix(in srgb,var(--fg) 3%,transparent)}
+.num{text-align:right;font-variant-numeric:tabular-nums}
+.scroll{overflow-x:auto}
+button,input,select{font:inherit;color:inherit}
+button{background:none;border:1px solid var(--line);border-radius:6px;padding:6px 14px;cursor:pointer}
+button:hover{border-color:var(--fg)}
+button.pri{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+button:focus-visible,input:focus-visible,a:focus-visible,tr:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+input[type=search]{width:100%;max-width:320px;padding:8px 0;border:0;border-bottom:1px solid var(--line);background:none;border-radius:0}
+.bar{display:flex;gap:24px;align-items:center;flex-wrap:wrap;margin-bottom:16px}
+label.t{display:flex;gap:8px;align-items:center;color:var(--mute);cursor:pointer}
+.dossier{padding:8px 0 24px;max-width:70ch}
+.dossier blockquote{margin:12px 0;padding-left:14px;border-left:2px solid var(--line);color:var(--mute)}
+.dossier mark{background:none;color:var(--fg);border-bottom:2px solid var(--acc)}
+.dossier .m{display:flex;gap:32px;flex-wrap:wrap;margin:12px 0}
+.dossier .m span{color:var(--mute);font-size:13px}.dossier .m b{display:block;color:var(--fg);font-size:18px;font-weight:500}
+.acts{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+.tag{color:var(--mute)}.tag.ok{color:var(--ok)}.tag.bad{color:var(--bad)}.tag.acc{color:var(--acc)}
+.drop{border:1px dashed var(--line);border-radius:8px;padding:28px;text-align:center;color:var(--mute);margin-bottom:32px}
+.drop:hover,.drop.on{border-color:var(--acc);color:var(--fg)}
+svg{display:block;width:100%;height:auto;overflow:visible}
+svg text{fill:var(--mute);font:11px "Instrument Sans",sans-serif}
+.legend{display:flex;gap:20px;color:var(--mute);font-size:13px;margin-bottom:8px}
+.legend i{display:inline-block;width:10px;height:2px;margin-right:6px;vertical-align:middle}
+.empty{color:var(--mute);padding:24px 0}
+@media (max-width:760px){.shell{grid-template-columns:1fr}nav{position:static;height:auto;padding:20px 20px 0;display:flex;gap:16px;flex-wrap:wrap;align-items:baseline}nav b{margin:0 8px 0 0;width:100%}main{padding:24px 20px 72px}.stats{gap:28px}h1{font-size:28px}}
+@media (prefers-reduced-motion:no-preference){main>section{animation:in .25s ease-out}@keyframes in{from{opacity:0}to{opacity:1}}}
+</style>
+</head>
+<body>
+<div class="shell">
+<nav aria-label="Main">
+<b>GRIP</b>
+<a href="#overview">Overview</a>
+<a href="#grievances">Grievances</a>
+<a href="#clusters">Root causes</a>
+<a href="#interventions">Interventions</a>
+<a href="#audit">Audit log</a>
+<button id="theme" type="button" aria-label="Switch theme">Theme</button>
+</nav>
+<main id="app"></main>
+</div>
+<script>
+const $=s=>document.querySelector(s);
+const pct=(a,b)=>Math.round(a/b*100);
+const inflow=[410,425,398,440,462,455,490,470,448,430,412,395];
+const repeat=[118,126,121,139,151,150,168,160,142,128,116,104];
+const G=[
+{id:"G-20418",d:"2026-11-24",dept:"Water",ward:"Ward 4",st:"Open",txt:"Very low pressure since morning, taps give a trickle",cit:"c9f3a1"},
+{id:"G-20391",d:"2026-11-23",dept:"Roads",ward:"Ward 7",st:"Resolved",txt:"Pothole near market has returned after patching last month",cit:"7be210"},
+{id:"G-20377",d:"2026-11-22",dept:"Sanitation",ward:"Ward 2",st:"Resolved",txt:"Dumpster overflowing again, not cleared for three days",cit:"41d9ee"},
+{id:"G-20352",d:"2026-11-21",dept:"Water",ward:"Ward 4",st:"Open",txt:"Water pressure drops every evening, Pump Station B offline",cit:"c9f3a1"},
+{id:"G-20340",d:"2026-11-20",dept:"Billing",ward:"Ward 9",st:"Open",txt:"Payment deducted but bill still shows unpaid",cit:"a05c77"},
+{id:"G-20311",d:"2026-11-19",dept:"Roads",ward:"Ward 7",st:"Resolved",txt:"Road caved in near school, bitumen damaged",cit:"22ab90"},
+{id:"G-20296",d:"2026-11-18",dept:"Electricity",ward:"Ward 5",st:"Resolved",txt:"Streetlight out on 5th main for second time this month",cit:"e6104c"}];
+const C=[
+{id:"K1",name:"Low pressure when Pump Station B is offline",dept:"Water",ward:"Ward 4",n:214,rec:62,sev:8,p:"p < 0.01",lift:"4.8×",fail:"41%",conf:"Pump Station B outage",
+ex:["Water <mark>low pressure</mark> since morning, <mark>Pump Station B</mark> off again","No water in the evening again, <mark>pressure</mark> is almost zero"],st:"Pending"},
+{id:"K2",name:"Patched potholes reopening within weeks",dept:"Roads",ward:"Ward 7",n:178,rec:54,sev:6,p:"p < 0.01",lift:"3.1×",fail:"37%",conf:"Contractor non-compliance",
+ex:["<mark>Pothole</mark> near market <mark>returned</mark> after patching","Road <mark>caved in</mark> near school, same stretch as last month"],st:"Pending"},
+{id:"K3",name:"Payment deducted, bill unpaid",dept:"Billing",ward:"City-wide",n:96,rec:71,sev:5,p:"p < 0.05",lift:"6.2×",fail:"58%",conf:"Payment gateway defect",
+ex:["<mark>Payment deducted</mark> but bill shows <mark>unpaid</mark>","Paid twice, <mark>no refund</mark> received"],st:"Pending"},
+{id:"K4",name:"Dumpsters not cleared on schedule",dept:"Sanitation",ward:"Ward 2",n:131,rec:38,sev:4,p:"p < 0.05",lift:"2.2×",fail:"22%",conf:"Collection route gap",
+ex:["<mark>Dumpster overflowing</mark> again, not cleared for three days"],st:"Pending"}];
+const I=[
+{id:"I1",name:"Replace 500 m ductile iron main, Ward 4",type:"Infrastructure renewal",date:"2026-09-01",pre:34,post:19,status:"Effective",delta:-44},
+{id:"I2",name:"Liquidated damages on road contractor",type:"Vendor enforcement",date:"2026-10-05",pre:22,post:19,status:"Inconclusive",delta:-14},
+{id:"I3",name:"Automatic refund on failed payments",type:"Policy shift",date:"2026-10-20",pre:12,post:15,status:"Regressive",delta:25}];
+const audit=[
+{t:"2026-11-26 10:42",a:"Nodal officer, Water",x:"Approved K1",y:"Pending → Approved"},
+{t:"2026-11-25 16:10",a:"Auditor",x:"Opened recurrence check",y:"Ward 7, Roads"},
+{t:"2026-11-22 09:03",a:"System",x:"Imported 1,204 grievances",y:"grievances_nov.csv"}];
+let ptr=0,sel=null,mask=true,q="",selI="I1";
+function rnd(i){const x=Math.sin(i*97.13)*10000;return x-Math.floor(x)}
+function path(v,w,h,max,min=0){return v.map((y,i)=>(i?"L":"M")+(i/(v.length-1)*w).toFixed(1)+" "+(h-(y-min)/(max-min)*h).toFixed(1)).join(" ")}
+function area(){const w=640,h=170,mx=500;
+const g=[0,250,500].map(v=>{const y=h-v/mx*h;return`<line x1="0" x2="${w}" y1="${y}" y2="${y}" stroke="var(--line)"/><text x="0" y="${y-4}">${v}</text>`}).join("");
+return`<svg viewBox="0 -8 ${w} ${h+28}" role="img" aria-label="Weekly grievance inflow and repeat complaints over twelve weeks">${g}
+<path d="${path(inflow,w,h,mx)}" fill="none" stroke="var(--fg)" stroke-width="1.5"/>
+<path d="${path(repeat,w,h,mx)}" fill="none" stroke="var(--acc)" stroke-width="2"/>
+<text x="0" y="${h+18}">12 weeks ago</text><text x="${w}" y="${h+18}" text-anchor="end">This week</text></svg>`}
+function run(i){const w=640,h=170,N=40,v=[];
+for(let k=0;k<N;k++){const b=k<20?i.pre:i.post;v.push(Math.max(2,b+(rnd(k+i.pre)-.5)*b*.5))}
+const mx=Math.max(...v)*1.15,x=20/(N-1)*w;
+const m=(a,b,val)=>{const y=h-val/mx*h;return`<line x1="${a}" x2="${b}" y1="${y}" y2="${y}" stroke="var(--acc)" stroke-width="2"/>`};
+return`<svg viewBox="0 -8 ${w} ${h+28}" role="img" aria-label="Daily complaints before and after ${i.name}">
+<path d="${path(v,w,h,mx)}" fill="none" stroke="var(--mute)" stroke-width="1"/>
+<line x1="${x}" x2="${x}" y1="0" y2="${h}" stroke="var(--fg)" stroke-dasharray="3 3"/>
+${m(0,x,i.pre)}${m(x,w,i.post)}
+<text x="${x+6}" y="10">Intervention ${i.date}</text>
+<text x="0" y="${h+18}">Daily complaints, 20 days before</text><text x="${w}" y="${h+18}" text-anchor="end">20 days after</text></svg>`}
+function bubble(){const w=640,h=200;
+const pts=C.map(c=>{const x=40+(c.n/260)*(w-80),y=h-(c.rec/100)*h,r=6+c.sev*2;
+return`<g><circle cx="${x}" cy="${y}" r="${r}" fill="${c.id===sel?"var(--acc)":"none"}" stroke="var(--acc)" stroke-width="1.5" opacity=".9" style="cursor:pointer" data-k="${c.id}" tabindex="0" role="button" aria-label="${c.name}"/><text x="${x}" y="${y-r-6}" text-anchor="middle">${c.id}</text></g>`}).join("");
+return`<svg viewBox="0 -20 ${w} ${h+44}" role="img" aria-label="Clusters by volume and recurrence"><line x1="0" x2="${w}" y1="${h}" y2="${h}" stroke="var(--line)"/><line x1="0" x2="0" y1="0" y2="${h}" stroke="var(--line)"/>${pts}
+<text x="${w}" y="${h+18}" text-anchor="end">More grievances</text><text x="6" y="8">Higher repeat rate</text></svg>`}
+const views={
+overview(){const tot=inflow.reduce((a,b)=>a+b),rep=repeat.reduce((a,b)=>a+b);
+return`<section><h1>Where complaints keep coming back</h1><p class="sub">Last 12 weeks across all departments. The blue line is complaints about issues that were already marked resolved.</p>
+<div class="stats"><div class="stat hero"><div class="n">${pct(rep,tot)}%</div><div class="l">Repeat complaint rate</div></div>
+<div class="stat"><div class="n">${tot.toLocaleString()}</div><div class="l">Grievances</div></div>
+<div class="stat"><div class="n">${C.filter(c=>c.st==="Pending").length}</div><div class="l">Root causes to review</div></div>
+<div class="stat"><div class="n">${I.length}</div><div class="l">Active interventions</div></div></div>
+<h2>Weekly inflow and repeats</h2><div class="legend"><span><i style="background:var(--fg)"></i>All grievances</span><span><i style="background:var(--acc)"></i>Repeats</span></div>${area()}
+<h2>Chronic failures by citizen impact</h2><div class="scroll"><table><tr><th>Failure</th><th>Department</th><th class="num">Grievances</th><th class="num">Repeat</th></tr>
+${[...C].sort((a,b)=>b.n*b.rec-a.n*a.rec).map(c=>`<tr><td><a href="#clusters" style="color:inherit">${c.name}</a></td><td>${c.dept}</td><td class="num">${c.n}</td><td class="num">${c.rec}%</td></tr>`).join("")}</table></div></section>`},
+grievances(){const rows=G.filter(g=>(g.txt+g.id+g.ward+g.dept).toLowerCase().includes(q.toLowerCase()));
+return`<section><h1>Grievances</h1><p class="sub">Personal details are removed before text is analysed.</p>
+<label class="drop" id="drop" style="display:block;cursor:pointer">Drop a CSV or Excel file here, or choose one<input id="file" type="file" accept=".csv,.xlsx" hidden><div id="fmsg" style="margin-top:6px;font-size:13px"></div></label>
+<div class="bar"><input id="q" type="search" placeholder="Search grievances" aria-label="Search grievances" value="${q}"><label class="t"><input id="mk" type="checkbox" ${mask?"checked":""}> Mask citizen IDs</label></div>
+<div class="scroll"><table><tr><th>ID</th><th>Filed</th><th>Department</th><th>Ward</th><th>Citizen</th><th>Description</th><th>Status</th></tr>
+${rows.map(g=>`<tr><td>${g.id}</td><td>${g.d}</td><td>${g.dept}</td><td>${g.ward}</td><td>${mask?"••••••":g.cit}</td><td>${g.txt}</td><td class="tag ${g.st==="Open"?"acc":""}">${g.st}</td></tr>`).join("")||`<tr><td colspan="7" class="empty">No grievances match “${q}”. Try a ward or department name.</td></tr>`}</table></div></section>`},
+clusters(){return`<section><h1>Root causes</h1><p class="sub">Each hypothesis cites the grievances behind it. Review it, then approve, change or reject.</p>${bubble()}
+<h2>Hypotheses</h2><div class="scroll"><table><tr><th>Pattern</th><th>Likely cause</th><th class="num">Grievances</th><th class="num">Repeat</th><th>Status</th></tr>
+${C.map(c=>`<tr class="row" tabindex="0" data-k="${c.id}"><td>${c.name}<div class="tag">${c.dept}, ${c.ward}</div></td><td>${c.conf}</td><td class="num">${c.n}</td><td class="num">${c.rec}%</td><td class="tag ${c.st==="Approved"?"ok":c.st==="Rejected"?"bad":""}">${c.st}</td></tr>${c.id===sel?`<tr><td colspan="5"><div class="dossier"><div class="m"><span><b>${c.n}</b>Supporting grievances</span><span><b>${c.lift}</b>More likely to mention it</span><span><b>${c.fail}</b>Re-filed within 14 days of closing</span><span><b>${c.p}</b>Significance</span></div>
+${c.ex.map((e,i)=>`<blockquote>${e}</blockquote>`).join("")}
+<div class="acts"><button class="pri" data-a="Approved">Approve</button><button data-a="Modified">Change cause</button><button data-a="Rejected">Reject</button></div></div></td></tr>`:""}`).join("")}</table></div></section>`},
+interventions(){const i=I.find(x=>x.id===selI);
+return`<section><h1>Interventions</h1><p class="sub">Each action is tracked against daily complaint volume before and after it started.</p>
+<div class="scroll"><table><tr><th>Action</th><th>Type</th><th>Started</th><th class="num">Change</th><th>Result</th></tr>
+${I.map(x=>`<tr class="row" tabindex="0" data-i="${x.id}"><td${x.id===selI?' style="font-weight:600"':""}>${x.name}</td><td>${x.type}</td><td>${x.date}</td><td class="num">${x.delta>0?"+":""}${x.delta}%</td><td class="tag ${x.status==="Effective"?"ok":x.status==="Regressive"?"bad":""}">${x.status}</td></tr>`).join("")}</table></div>
+<h2>${i.name}</h2>${run(i)}</section>`},
+audit(){return`<section><h1>Audit log</h1><p class="sub">Entries cannot be edited or removed.</p><div class="scroll"><table><tr><th>Time</th><th>Who</th><th>Action</th><th>Change</th></tr>
+${audit.map(a=>`<tr><td>${a.t}</td><td>${a.a}</td><td>${a.x}</td><td class="tag">${a.y}</td></tr>`).join("")}</table></div></section>`}};
+function draw(){const v=(location.hash||"#overview").slice(1);const k=views[v]?v:"overview";
+$("#app").innerHTML=views[k]();
+document.querySelectorAll("nav a").forEach(a=>a.toggleAttribute("aria-current",a.getAttribute("href")==="#"+k));
+bind()}
+function bind(){
+const qi=$("#q");if(qi)qi.oninput=e=>{q=e.target.value;const p=e.target.selectionStart;draw();const n=$("#q");n.focus();n.setSelectionRange(p,p)};
+const mk=$("#mk");if(mk)mk.onchange=e=>{mask=e.target.checked;draw()};
+const f=$("#file");if(f)f.onchange=e=>{const x=e.target.files[0];$("#fmsg").textContent=x?x.name+" selected. Checking columns before import.":""};
+document.querySelectorAll("tr[data-k],circle[data-k]").forEach(el=>{const go=()=>{sel=sel===el.dataset.k?null:el.dataset.k;if(location.hash!=="#clusters")location.hash="#clusters";else draw()};el.onclick=go;el.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();go()}}});
+document.querySelectorAll("tr[data-i]").forEach(el=>{const go=()=>{selI=el.dataset.i;draw()};el.onclick=go;el.onkeydown=e=>{if(e.key==="Enter"){go()}}});
+document.querySelectorAll("button[data-a]").forEach(b=>b.onclick=()=>{
+const c=C.find(x=>x.id===sel);let a=b.dataset.a,why="";
+if(a==="Rejected"){why=prompt("Why is this not a systemic cause?");if(!why)return}
+const old=c.st;c.st=a;const d=new Date();
+audit.unshift({t:d.toISOString().slice(0,16).replace("T"," "),a:"Nodal officer, "+c.dept,x:a+" "+c.id,y:old+" → "+a+(why?" ("+why+")":"")});draw()})}
+$("#theme").onclick=()=>{const r=document.documentElement,d=getComputedStyle(r).colorScheme==="dark";r.dataset.theme=d?"light":"dark"};
+addEventListener("hashchange",draw);draw();
+</script>
+</body>
+</html>

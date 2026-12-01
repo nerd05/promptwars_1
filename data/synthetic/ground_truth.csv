@@ -1,0 +1,501 @@
+grievance_id,root_cause_id,root_cause_label,cluster_id,is_repeat_complaint
+MP-GRV-2024-0001,RC_05,Equipment failure,CLUST_002,False
+MP-GRV-2024-0002,RC_10,Inadequate monitoring,CLUST_014,True
+MP-GRV-2025-0003,RC_01,Inadequate maintenance,CLUST_008,False
+MP-GRV-2024-0004,RC_02,Delayed administrative processing,CLUST_015,False
+MP-GRV-2025-0005,RC_10,Inadequate monitoring,CLUST_ISOLATED_115,False
+MP-GRV-2024-0006,RC_05,Equipment failure,CLUST_ISOLATED_080,False
+MP-GRV-2025-0007,RC_03,Infrastructure deterioration,CLUST_028,True
+MP-GRV-2024-0008,RC_02,Delayed administrative processing,CLUST_005,False
+MP-GRV-2024-0009,RC_02,Delayed administrative processing,CLUST_005,False
+MP-GRV-2025-0010,RC_04,Poor quality inspection,CLUST_ISOLATED_091,False
+MP-GRV-2025-0011,RC_02,Delayed administrative processing,CLUST_ISOLATED_118,False
+MP-GRV-2026-0012,RC_10,Inadequate monitoring,CLUST_ISOLATED_117,False
+MP-GRV-2026-0013,RC_01,Inadequate maintenance,CLUST_025,True
+MP-GRV-2025-0014,RC_03,Infrastructure deterioration,CLUST_001,False
+MP-GRV-2026-0015,RC_01,Inadequate maintenance,CLUST_ISOLATED_073,False
+MP-GRV-2026-0016,RC_07,Inefficient workflow,CLUST_007,False
+MP-GRV-2024-0017,RC_07,Inefficient workflow,CLUST_022,True
+MP-GRV-2025-0018,RC_08,Communication failures,CLUST_013,False
+MP-GRV-2024-0019,RC_07,Inefficient workflow,CLUST_022,False
+MP-GRV-2025-0020,RC_05,Equipment failure,CLUST_006,False
+MP-GRV-2025-0021,RC_01,Inadequate maintenance,CLUST_024,True
+MP-GRV-2025-0022,RC_09,Contractor performance issues,CLUST_003,True
+MP-GRV-2025-0023,RC_08,Communication failures,CLUST_013,True
+MP-GRV-2024-0024,RC_06,Resource shortages,CLUST_004,True
+MP-GRV-2025-0025,RC_10,Inadequate monitoring,CLUST_021,True
+MP-GRV-2026-0026,RC_01,Inadequate maintenance,CLUST_011,False
+MP-GRV-2026-0027,RC_01,Inadequate maintenance,CLUST_ISOLATED_121,False
+MP-GRV-2025-0028,RC_10,Inadequate monitoring,CLUST_021,True
+MP-GRV-2026-0029,RC_10,Inadequate monitoring,CLUST_ISOLATED_037,False
+MP-GRV-2024-0030,RC_02,Delayed administrative processing,CLUST_005,False
+MP-GRV-2025-0031,RC_05,Equipment failure,CLUST_006,True
+MP-GRV-2025-0032,RC_06,Resource shortages,CLUST_020,True
+MP-GRV-2025-0033,RC_01,Inadequate maintenance,CLUST_008,True
+MP-GRV-2024-0034,RC_10,Inadequate monitoring,CLUST_ISOLATED_051,False
+MP-GRV-2025-0035,RC_03,Infrastructure deterioration,CLUST_012,True
+MP-GRV-2024-0036,RC_04,Poor quality inspection,CLUST_ISOLATED_107,False
+MP-GRV-2026-0037,RC_04,Poor quality inspection,CLUST_010,True
+MP-GRV-2025-0038,RC_03,Infrastructure deterioration,CLUST_012,False
+MP-GRV-2026-0039,RC_04,Poor quality inspection,CLUST_ISOLATED_027,False
+MP-GRV-2024-0040,RC_07,Inefficient workflow,CLUST_022,False
+MP-GRV-2024-0041,RC_10,Inadequate monitoring,CLUST_014,False
+MP-GRV-2025-0042,RC_04,Poor quality inspection,CLUST_ISOLATED_056,False
+MP-GRV-2024-0043,RC_10,Inadequate monitoring,CLUST_018,True
+MP-GRV-2024-0044,RC_06,Resource shortages,CLUST_004,True
+MP-GRV-2024-0045,RC_02,Delayed administrative processing,CLUST_ISOLATED_022,False
+MP-GRV-2025-0046,RC_03,Infrastructure deterioration,CLUST_028,False
+MP-GRV-2025-0047,RC_01,Inadequate maintenance,CLUST_ISOLATED_098,False
+MP-GRV-2025-0048,RC_01,Inadequate maintenance,CLUST_024,False
+MP-GRV-2024-0049,RC_02,Delayed administrative processing,CLUST_ISOLATED_094,False
+MP-GRV-2024-0050,RC_04,Poor quality inspection,CLUST_ISOLATED_024,False
+MP-GRV-2025-0051,RC_01,Inadequate maintenance,CLUST_008,False
+MP-GRV-2025-0052,RC_01,Inadequate maintenance,CLUST_024,True
+MP-GRV-2025-0053,RC_03,Infrastructure deterioration,CLUST_001,False
+MP-GRV-2025-0054,RC_09,Contractor performance issues,CLUST_027,True
+MP-GRV-2024-0055,RC_10,Inadequate monitoring,CLUST_014,True
+MP-GRV-2025-0056,RC_04,Poor quality inspection,CLUST_ISOLATED_088,False
+MP-GRV-2024-0057,RC_09,Contractor performance issues,CLUST_016,False
+MP-GRV-2024-0058,RC_10,Inadequate monitoring,CLUST_ISOLATED_044,False
+MP-GRV-2024-0059,RC_04,Poor quality inspection,CLUST_ISOLATED_120,False
+MP-GRV-2024-0060,RC_04,Poor quality inspection,CLUST_ISOLATED_072,False
+MP-GRV-2024-0061,RC_05,Equipment failure,CLUST_030,True
+MP-GRV-2026-0062,RC_10,Inadequate monitoring,CLUST_ISOLATED_003,False
+MP-GRV-2026-0063,RC_04,Poor quality inspection,CLUST_010,True
+MP-GRV-2024-0064,RC_10,Inadequate monitoring,CLUST_018,False
+MP-GRV-2025-0065,RC_09,Contractor performance issues,CLUST_027,False
+MP-GRV-2026-0066,RC_10,Inadequate monitoring,CLUST_029,True
+MP-GRV-2024-0067,RC_05,Equipment failure,CLUST_002,False
+MP-GRV-2025-0068,RC_09,Contractor performance issues,CLUST_027,False
+MP-GRV-2025-0069,RC_09,Contractor performance issues,CLUST_003,True
+MP-GRV-2025-0070,RC_10,Inadequate monitoring,CLUST_ISOLATED_099,False
+MP-GRV-2026-0071,RC_01,Inadequate maintenance,CLUST_011,True
+MP-GRV-2024-0072,RC_04,Poor quality inspection,CLUST_031,True
+MP-GRV-2025-0073,RC_03,Infrastructure deterioration,CLUST_012,True
+MP-GRV-2025-0074,RC_03,Infrastructure deterioration,CLUST_001,False
+MP-GRV-2025-0075,RC_07,Inefficient workflow,CLUST_ISOLATED_074,False
+MP-GRV-2025-0076,RC_06,Resource shortages,CLUST_020,False
+MP-GRV-2025-0077,RC_01,Inadequate maintenance,CLUST_008,False
+MP-GRV-2024-0078,RC_06,Resource shortages,CLUST_004,True
+MP-GRV-2025-0079,RC_04,Poor quality inspection,CLUST_ISOLATED_059,False
+MP-GRV-2025-0080,RC_08,Communication failures,CLUST_019,True
+MP-GRV-2024-0081,RC_05,Equipment failure,CLUST_002,True
+MP-GRV-2025-0082,RC_04,Poor quality inspection,CLUST_023,True
+MP-GRV-2024-0083,RC_05,Equipment failure,CLUST_030,False
+MP-GRV-2026-0084,RC_01,Inadequate maintenance,CLUST_011,False
+MP-GRV-2024-0085,RC_07,Inefficient workflow,CLUST_022,False
+MP-GRV-2024-0086,RC_02,Delayed administrative processing,CLUST_005,True
+MP-GRV-2025-0087,RC_05,Equipment failure,CLUST_017,True
+MP-GRV-2024-0088,RC_04,Poor quality inspection,CLUST_031,False
+MP-GRV-2026-0089,RC_01,Inadequate maintenance,CLUST_011,False
+MP-GRV-2025-0090,RC_10,Inadequate monitoring,CLUST_021,False
+MP-GRV-2026-0091,RC_10,Inadequate monitoring,CLUST_ISOLATED_005,False
+MP-GRV-2026-0092,RC_01,Inadequate maintenance,CLUST_011,True
+MP-GRV-2024-0093,RC_10,Inadequate monitoring,CLUST_018,False
+MP-GRV-2024-0094,RC_06,Resource shortages,CLUST_ISOLATED_100,False
+MP-GRV-2026-0095,RC_07,Inefficient workflow,CLUST_007,True
+MP-GRV-2024-0096,RC_07,Inefficient workflow,CLUST_022,True
+MP-GRV-2024-0097,RC_02,Delayed administrative processing,CLUST_015,False
+MP-GRV-2024-0098,RC_09,Contractor performance issues,CLUST_016,True
+MP-GRV-2025-0099,RC_08,Communication failures,CLUST_019,True
+MP-GRV-2025-0100,RC_05,Equipment failure,CLUST_006,False
+MP-GRV-2026-0101,RC_06,Resource shortages,CLUST_ISOLATED_079,False
+MP-GRV-2025-0102,RC_01,Inadequate maintenance,CLUST_008,True
+MP-GRV-2025-0103,RC_09,Contractor performance issues,CLUST_003,False
+MP-GRV-2025-0104,RC_08,Communication failures,CLUST_032,False
+MP-GRV-2025-0105,RC_01,Inadequate maintenance,CLUST_024,True
+MP-GRV-2025-0106,RC_03,Infrastructure deterioration,CLUST_001,True
+MP-GRV-2026-0107,RC_04,Poor quality inspection,CLUST_010,True
+MP-GRV-2024-0108,RC_06,Resource shortages,CLUST_ISOLATED_031,False
+MP-GRV-2025-0109,RC_05,Equipment failure,CLUST_017,False
+MP-GRV-2024-0110,RC_10,Inadequate monitoring,CLUST_014,False
+MP-GRV-2025-0111,RC_04,Poor quality inspection,CLUST_023,False
+MP-GRV-2024-0112,RC_08,Communication failures,CLUST_ISOLATED_071,False
+MP-GRV-2026-0113,RC_04,Poor quality inspection,CLUST_ISOLATED_043,False
+MP-GRV-2026-0114,RC_02,Delayed administrative processing,CLUST_ISOLATED_110,False
+MP-GRV-2026-0115,RC_10,Inadequate monitoring,CLUST_ISOLATED_131,False
+MP-GRV-2025-0116,RC_10,Inadequate monitoring,CLUST_021,False
+MP-GRV-2026-0117,RC_01,Inadequate maintenance,CLUST_025,True
+MP-GRV-2024-0118,RC_10,Inadequate monitoring,CLUST_014,False
+MP-GRV-2024-0119,RC_02,Delayed administrative processing,CLUST_ISOLATED_014,False
+MP-GRV-2025-0120,RC_01,Inadequate maintenance,CLUST_008,False
+MP-GRV-2024-0121,RC_05,Equipment failure,CLUST_ISOLATED_096,False
+MP-GRV-2024-0122,RC_05,Equipment failure,CLUST_002,False
+MP-GRV-2025-0123,RC_06,Resource shortages,CLUST_020,False
+MP-GRV-2025-0124,RC_09,Contractor performance issues,CLUST_003,True
+MP-GRV-2024-0125,RC_06,Resource shortages,CLUST_009,True
+MP-GRV-2025-0126,RC_03,Infrastructure deterioration,CLUST_012,False
+MP-GRV-2024-0127,RC_04,Poor quality inspection,CLUST_031,True
+MP-GRV-2025-0128,RC_01,Inadequate maintenance,CLUST_024,False
+MP-GRV-2024-0129,RC_06,Resource shortages,CLUST_004,False
+MP-GRV-2026-0130,RC_09,Contractor performance issues,CLUST_ISOLATED_065,False
+MP-GRV-2024-0131,RC_06,Resource shortages,CLUST_009,True
+MP-GRV-2026-0132,RC_10,Inadequate monitoring,CLUST_029,False
+MP-GRV-2025-0133,RC_10,Inadequate monitoring,CLUST_ISOLATED_060,False
+MP-GRV-2025-0134,RC_08,Communication failures,CLUST_019,False
+MP-GRV-2026-0135,RC_01,Inadequate maintenance,CLUST_025,True
+MP-GRV-2025-0136,RC_03,Infrastructure deterioration,CLUST_028,True
+MP-GRV-2024-0137,RC_09,Contractor performance issues,CLUST_016,True
+MP-GRV-2025-0138,RC_01,Inadequate maintenance,CLUST_ISOLATED_025,False
+MP-GRV-2025-0139,RC_03,Infrastructure deterioration,CLUST_001,True
+MP-GRV-2024-0140,RC_04,Poor quality inspection,CLUST_031,False
+MP-GRV-2025-0141,RC_08,Communication failures,CLUST_013,False
+MP-GRV-2025-0142,RC_02,Delayed administrative processing,CLUST_026,False
+MP-GRV-2025-0143,RC_10,Inadequate monitoring,CLUST_021,False
+MP-GRV-2026-0144,RC_07,Inefficient workflow,CLUST_007,False
+MP-GRV-2024-0145,RC_06,Resource shortages,CLUST_004,False
+MP-GRV-2025-0146,RC_06,Resource shortages,CLUST_020,True
+MP-GRV-2025-0147,RC_03,Infrastructure deterioration,CLUST_012,True
+MP-GRV-2025-0148,RC_03,Infrastructure deterioration,CLUST_028,False
+MP-GRV-2025-0149,RC_09,Contractor performance issues,CLUST_ISOLATED_001,False
+MP-GRV-2024-0150,RC_02,Delayed administrative processing,CLUST_005,True
+MP-GRV-2024-0151,RC_02,Delayed administrative processing,CLUST_015,True
+MP-GRV-2024-0152,RC_06,Resource shortages,CLUST_004,False
+MP-GRV-2026-0153,RC_10,Inadequate monitoring,CLUST_029,True
+MP-GRV-2025-0154,RC_03,Infrastructure deterioration,CLUST_001,True
+MP-GRV-2024-0155,RC_06,Resource shortages,CLUST_009,False
+MP-GRV-2024-0156,RC_07,Inefficient workflow,CLUST_022,True
+MP-GRV-2025-0157,RC_10,Inadequate monitoring,CLUST_ISOLATED_035,False
+MP-GRV-2024-0158,RC_01,Inadequate maintenance,CLUST_ISOLATED_066,False
+MP-GRV-2025-0159,RC_09,Contractor performance issues,CLUST_027,False
+MP-GRV-2025-0160,RC_08,Communication failures,CLUST_013,True
+MP-GRV-2026-0161,RC_07,Inefficient workflow,CLUST_007,False
+MP-GRV-2024-0162,RC_06,Resource shortages,CLUST_ISOLATED_052,False
+MP-GRV-2026-0163,RC_10,Inadequate monitoring,CLUST_029,False
+MP-GRV-2025-0164,RC_02,Delayed administrative processing,CLUST_ISOLATED_030,False
+MP-GRV-2025-0165,RC_09,Contractor performance issues,CLUST_ISOLATED_017,False
+MP-GRV-2024-0166,RC_09,Contractor performance issues,CLUST_016,True
+MP-GRV-2025-0167,RC_09,Contractor performance issues,CLUST_027,False
+MP-GRV-2026-0168,RC_01,Inadequate maintenance,CLUST_ISOLATED_130,False
+MP-GRV-2025-0169,RC_08,Communication failures,CLUST_019,False
+MP-GRV-2024-0170,RC_10,Inadequate monitoring,CLUST_014,False
+MP-GRV-2026-0171,RC_01,Inadequate maintenance,CLUST_ISOLATED_082,False
+MP-GRV-2025-0172,RC_08,Communication failures,CLUST_019,True
+MP-GRV-2025-0173,RC_10,Inadequate monitoring,CLUST_ISOLATED_076,False
+MP-GRV-2025-0174,RC_09,Contractor performance issues,CLUST_003,True
+MP-GRV-2024-0175,RC_02,Delayed administrative processing,CLUST_015,False
+MP-GRV-2024-0176,RC_09,Contractor performance issues,CLUST_016,False
+MP-GRV-2025-0177,RC_02,Delayed administrative processing,CLUST_ISOLATED_038,False
+MP-GRV-2026-0178,RC_07,Inefficient workflow,CLUST_007,True
+MP-GRV-2025-0179,RC_07,Inefficient workflow,CLUST_ISOLATED_106,False
+MP-GRV-2025-0180,RC_03,Infrastructure deterioration,CLUST_028,True
+MP-GRV-2025-0181,RC_08,Communication failures,CLUST_019,False
+MP-GRV-2024-0182,RC_07,Inefficient workflow,CLUST_ISOLATED_026,False
+MP-GRV-2025-0183,RC_03,Infrastructure deterioration,CLUST_028,False
+MP-GRV-2024-0184,RC_04,Poor quality inspection,CLUST_031,False
+MP-GRV-2026-0185,RC_02,Delayed administrative processing,CLUST_ISOLATED_006,False
+MP-GRV-2026-0186,RC_10,Inadequate monitoring,CLUST_029,True
+MP-GRV-2026-0187,RC_01,Inadequate maintenance,CLUST_ISOLATED_018,False
+MP-GRV-2025-0188,RC_05,Equipment failure,CLUST_017,False
+MP-GRV-2025-0189,RC_03,Infrastructure deterioration,CLUST_028,True
+MP-GRV-2025-0190,RC_05,Equipment failure,CLUST_006,False
+MP-GRV-2024-0191,RC_06,Resource shortages,CLUST_004,True
+MP-GRV-2024-0192,RC_05,Equipment failure,CLUST_002,False
+MP-GRV-2025-0193,RC_05,Equipment failure,CLUST_017,True
+MP-GRV-2024-0194,RC_05,Equipment failure,CLUST_002,True
+MP-GRV-2025-0195,RC_03,Infrastructure deterioration,CLUST_001,True
+MP-GRV-2024-0196,RC_07,Inefficient workflow,CLUST_ISOLATED_122,False
+MP-GRV-2025-0197,RC_02,Delayed administrative processing,CLUST_026,True
+MP-GRV-2026-0198,RC_04,Poor quality inspection,CLUST_010,True
+MP-GRV-2025-0199,RC_10,Inadequate monitoring,CLUST_021,True
+MP-GRV-2024-0200,RC_06,Resource shortages,CLUST_004,False
+MP-GRV-2025-0201,RC_01,Inadequate maintenance,CLUST_024,True
+MP-GRV-2024-0202,RC_06,Resource shortages,CLUST_ISOLATED_127,False
+MP-GRV-2024-0203,RC_05,Equipment failure,CLUST_002,True
+MP-GRV-2026-0204,RC_01,Inadequate maintenance,CLUST_025,True
+MP-GRV-2025-0205,RC_04,Poor quality inspection,CLUST_023,True
+MP-GRV-2024-0206,RC_04,Poor quality inspection,CLUST_ISOLATED_104,False
+MP-GRV-2024-0207,RC_09,Contractor performance issues,CLUST_016,True
+MP-GRV-2024-0208,RC_02,Delayed administrative processing,CLUST_015,True
+MP-GRV-2025-0209,RC_08,Communication failures,CLUST_019,True
+MP-GRV-2026-0210,RC_06,Resource shortages,CLUST_ISOLATED_004,False
+MP-GRV-2026-0211,RC_01,Inadequate maintenance,CLUST_025,True
+MP-GRV-2026-0212,RC_04,Poor quality inspection,CLUST_010,False
+MP-GRV-2026-0213,RC_05,Equipment failure,CLUST_ISOLATED_048,False
+MP-GRV-2025-0214,RC_08,Communication failures,CLUST_032,True
+MP-GRV-2026-0215,RC_10,Inadequate monitoring,CLUST_029,True
+MP-GRV-2024-0216,RC_10,Inadequate monitoring,CLUST_014,False
+MP-GRV-2024-0217,RC_02,Delayed administrative processing,CLUST_015,False
+MP-GRV-2026-0218,RC_06,Resource shortages,CLUST_ISOLATED_063,False
+MP-GRV-2026-0219,RC_10,Inadequate monitoring,CLUST_ISOLATED_021,False
+MP-GRV-2026-0220,RC_10,Inadequate monitoring,CLUST_029,False
+MP-GRV-2025-0221,RC_03,Infrastructure deterioration,CLUST_001,False
+MP-GRV-2026-0222,RC_08,Communication failures,CLUST_ISOLATED_119,False
+MP-GRV-2025-0223,RC_03,Infrastructure deterioration,CLUST_012,False
+MP-GRV-2025-0224,RC_10,Inadequate monitoring,CLUST_021,False
+MP-GRV-2024-0225,RC_06,Resource shortages,CLUST_004,True
+MP-GRV-2024-0226,RC_02,Delayed administrative processing,CLUST_ISOLATED_086,False
+MP-GRV-2024-0227,RC_05,Equipment failure,CLUST_002,True
+MP-GRV-2025-0228,RC_02,Delayed administrative processing,CLUST_026,False
+MP-GRV-2025-0229,RC_02,Delayed administrative processing,CLUST_026,True
+MP-GRV-2024-0230,RC_02,Delayed administrative processing,CLUST_005,False
+MP-GRV-2024-0231,RC_10,Inadequate monitoring,CLUST_014,True
+MP-GRV-2025-0232,RC_02,Delayed administrative processing,CLUST_ISOLATED_054,False
+MP-GRV-2026-0233,RC_07,Inefficient workflow,CLUST_007,False
+MP-GRV-2025-0234,RC_03,Infrastructure deterioration,CLUST_001,True
+MP-GRV-2024-0235,RC_08,Communication failures,CLUST_ISOLATED_039,False
+MP-GRV-2024-0236,RC_05,Equipment failure,CLUST_030,False
+MP-GRV-2026-0237,RC_06,Resource shortages,CLUST_ISOLATED_068,False
+MP-GRV-2024-0238,RC_10,Inadequate monitoring,CLUST_018,False
+MP-GRV-2026-0239,RC_01,Inadequate maintenance,CLUST_011,True
+MP-GRV-2024-0240,RC_05,Equipment failure,CLUST_030,True
+MP-GRV-2025-0241,RC_05,Equipment failure,CLUST_017,True
+MP-GRV-2024-0242,RC_10,Inadequate monitoring,CLUST_018,True
+MP-GRV-2025-0243,RC_03,Infrastructure deterioration,CLUST_012,False
+MP-GRV-2025-0244,RC_06,Resource shortages,CLUST_020,True
+MP-GRV-2026-0245,RC_06,Resource shortages,CLUST_ISOLATED_095,False
+MP-GRV-2026-0246,RC_07,Inefficient workflow,CLUST_007,False
+MP-GRV-2024-0247,RC_09,Contractor performance issues,CLUST_016,False
+MP-GRV-2025-0248,RC_03,Infrastructure deterioration,CLUST_012,True
+MP-GRV-2026-0249,RC_05,Equipment failure,CLUST_ISOLATED_064,False
+MP-GRV-2024-0250,RC_06,Resource shortages,CLUST_009,False
+MP-GRV-2025-0251,RC_09,Contractor performance issues,CLUST_003,False
+MP-GRV-2025-0252,RC_10,Inadequate monitoring,CLUST_021,True
+MP-GRV-2025-0253,RC_09,Contractor performance issues,CLUST_ISOLATED_049,False
+MP-GRV-2025-0254,RC_08,Communication failures,CLUST_ISOLATED_087,False
+MP-GRV-2026-0255,RC_02,Delayed administrative processing,CLUST_ISOLATED_102,False
+MP-GRV-2026-0256,RC_07,Inefficient workflow,CLUST_ISOLATED_058,False
+MP-GRV-2025-0257,RC_02,Delayed administrative processing,CLUST_026,False
+MP-GRV-2026-0258,RC_01,Inadequate maintenance,CLUST_011,False
+MP-GRV-2026-0259,RC_01,Inadequate maintenance,CLUST_011,False
+MP-GRV-2025-0260,RC_06,Resource shortages,CLUST_020,False
+MP-GRV-2024-0261,RC_02,Delayed administrative processing,CLUST_015,True
+MP-GRV-2024-0262,RC_02,Delayed administrative processing,CLUST_005,True
+MP-GRV-2025-0263,RC_03,Infrastructure deterioration,CLUST_001,False
+MP-GRV-2025-0264,RC_10,Inadequate monitoring,CLUST_021,True
+MP-GRV-2026-0265,RC_10,Inadequate monitoring,CLUST_ISOLATED_029,False
+MP-GRV-2024-0266,RC_05,Equipment failure,CLUST_ISOLATED_112,False
+MP-GRV-2024-0267,RC_09,Contractor performance issues,CLUST_016,False
+MP-GRV-2025-0268,RC_04,Poor quality inspection,CLUST_023,True
+MP-GRV-2025-0269,RC_02,Delayed administrative processing,CLUST_026,False
+MP-GRV-2026-0270,RC_04,Poor quality inspection,CLUST_010,False
+MP-GRV-2026-0271,RC_04,Poor quality inspection,CLUST_010,False
+MP-GRV-2024-0272,RC_02,Delayed administrative processing,CLUST_015,True
+MP-GRV-2024-0273,RC_06,Resource shortages,CLUST_004,True
+MP-GRV-2024-0274,RC_10,Inadequate monitoring,CLUST_018,False
+MP-GRV-2026-0275,RC_09,Contractor performance issues,CLUST_ISOLATED_097,False
+MP-GRV-2026-0276,RC_07,Inefficient workflow,CLUST_007,True
+MP-GRV-2024-0277,RC_01,Inadequate maintenance,CLUST_ISOLATED_057,False
+MP-GRV-2025-0278,RC_09,Contractor performance issues,CLUST_003,True
+MP-GRV-2025-0279,RC_04,Poor quality inspection,CLUST_023,True
+MP-GRV-2025-0280,RC_01,Inadequate maintenance,CLUST_008,True
+MP-GRV-2026-0281,RC_04,Poor quality inspection,CLUST_010,False
+MP-GRV-2025-0282,RC_01,Inadequate maintenance,CLUST_024,False
+MP-GRV-2024-0283,RC_10,Inadequate monitoring,CLUST_014,True
+MP-GRV-2024-0284,RC_06,Resource shortages,CLUST_004,False
+MP-GRV-2025-0285,RC_08,Communication failures,CLUST_032,False
+MP-GRV-2026-0286,RC_01,Inadequate maintenance,CLUST_025,False
+MP-GRV-2024-0287,RC_07,Inefficient workflow,CLUST_022,False
+MP-GRV-2025-0288,RC_08,Communication failures,CLUST_013,True
+MP-GRV-2025-0289,RC_09,Contractor performance issues,CLUST_003,False
+MP-GRV-2024-0290,RC_10,Inadequate monitoring,CLUST_ISOLATED_012,False
+MP-GRV-2026-0291,RC_07,Inefficient workflow,CLUST_007,True
+MP-GRV-2025-0292,RC_09,Contractor performance issues,CLUST_027,False
+MP-GRV-2026-0293,RC_07,Inefficient workflow,CLUST_007,True
+MP-GRV-2025-0294,RC_10,Inadequate monitoring,CLUST_021,False
+MP-GRV-2024-0295,RC_02,Delayed administrative processing,CLUST_015,False
+MP-GRV-2025-0296,RC_09,Contractor performance issues,CLUST_ISOLATED_081,False
+MP-GRV-2025-0297,RC_09,Contractor performance issues,CLUST_ISOLATED_113,False
+MP-GRV-2024-0298,RC_04,Poor quality inspection,CLUST_031,True
+MP-GRV-2025-0299,RC_05,Equipment failure,CLUST_006,True
+MP-GRV-2025-0300,RC_03,Infrastructure deterioration,CLUST_012,False
+MP-GRV-2026-0301,RC_01,Inadequate maintenance,CLUST_025,False
+MP-GRV-2025-0302,RC_03,Infrastructure deterioration,CLUST_012,True
+MP-GRV-2025-0303,RC_08,Communication failures,CLUST_019,True
+MP-GRV-2024-0304,RC_05,Equipment failure,CLUST_002,True
+MP-GRV-2025-0305,RC_05,Equipment failure,CLUST_017,False
+MP-GRV-2025-0306,RC_10,Inadequate monitoring,CLUST_ISOLATED_109,False
+MP-GRV-2025-0307,RC_04,Poor quality inspection,CLUST_023,True
+MP-GRV-2025-0308,RC_10,Inadequate monitoring,CLUST_ISOLATED_067,False
+MP-GRV-2025-0309,RC_01,Inadequate maintenance,CLUST_008,True
+MP-GRV-2024-0310,RC_06,Resource shortages,CLUST_004,False
+MP-GRV-2025-0311,RC_02,Delayed administrative processing,CLUST_ISOLATED_070,False
+MP-GRV-2025-0312,RC_06,Resource shortages,CLUST_020,False
+MP-GRV-2025-0313,RC_06,Resource shortages,CLUST_ISOLATED_047,False
+MP-GRV-2024-0314,RC_06,Resource shortages,CLUST_009,False
+MP-GRV-2026-0315,RC_06,Resource shortages,CLUST_ISOLATED_111,False
+MP-GRV-2024-0316,RC_01,Inadequate maintenance,CLUST_ISOLATED_041,False
+MP-GRV-2025-0317,RC_01,Inadequate maintenance,CLUST_024,True
+MP-GRV-2026-0318,RC_10,Inadequate monitoring,CLUST_ISOLATED_085,False
+MP-GRV-2024-0319,RC_09,Contractor performance issues,CLUST_016,True
+MP-GRV-2026-0320,RC_04,Poor quality inspection,CLUST_010,True
+MP-GRV-2025-0321,RC_06,Resource shortages,CLUST_020,False
+MP-GRV-2025-0322,RC_03,Infrastructure deterioration,CLUST_028,False
+MP-GRV-2024-0323,RC_06,Resource shortages,CLUST_009,True
+MP-GRV-2024-0324,RC_04,Poor quality inspection,CLUST_031,False
+MP-GRV-2024-0325,RC_08,Communication failures,CLUST_ISOLATED_103,False
+MP-GRV-2026-0326,RC_04,Poor quality inspection,CLUST_ISOLATED_040,False
+MP-GRV-2026-0327,RC_01,Inadequate maintenance,CLUST_025,False
+MP-GRV-2024-0328,RC_01,Inadequate maintenance,CLUST_ISOLATED_034,False
+MP-GRV-2024-0329,RC_06,Resource shortages,CLUST_ISOLATED_116,False
+MP-GRV-2026-0330,RC_04,Poor quality inspection,CLUST_ISOLATED_075,False
+MP-GRV-2025-0331,RC_08,Communication failures,CLUST_032,False
+MP-GRV-2024-0332,RC_02,Delayed administrative processing,CLUST_ISOLATED_078,False
+MP-GRV-2025-0333,RC_08,Communication failures,CLUST_013,False
+MP-GRV-2025-0334,RC_04,Poor quality inspection,CLUST_023,False
+MP-GRV-2026-0335,RC_01,Inadequate maintenance,CLUST_011,False
+MP-GRV-2025-0336,RC_05,Equipment failure,CLUST_017,True
+MP-GRV-2024-0337,RC_05,Equipment failure,CLUST_030,False
+MP-GRV-2026-0338,RC_10,Inadequate monitoring,CLUST_029,True
+MP-GRV-2026-0339,RC_04,Poor quality inspection,CLUST_010,True
+MP-GRV-2024-0340,RC_04,Poor quality inspection,CLUST_ISOLATED_008,False
+MP-GRV-2025-0341,RC_03,Infrastructure deterioration,CLUST_028,False
+MP-GRV-2024-0342,RC_02,Delayed administrative processing,CLUST_005,False
+MP-GRV-2026-0343,RC_02,Delayed administrative processing,CLUST_ISOLATED_046,False
+MP-GRV-2024-0344,RC_09,Contractor performance issues,CLUST_016,False
+MP-GRV-2024-0345,RC_05,Equipment failure,CLUST_002,False
+MP-GRV-2026-0346,RC_06,Resource shortages,CLUST_ISOLATED_015,False
+MP-GRV-2024-0347,RC_06,Resource shortages,CLUST_009,True
+MP-GRV-2025-0348,RC_08,Communication failures,CLUST_013,True
+MP-GRV-2025-0349,RC_09,Contractor performance issues,CLUST_003,True
+MP-GRV-2024-0350,RC_06,Resource shortages,CLUST_ISOLATED_036,False
+MP-GRV-2026-0351,RC_01,Inadequate maintenance,CLUST_011,True
+MP-GRV-2024-0352,RC_04,Poor quality inspection,CLUST_031,False
+MP-GRV-2026-0353,RC_10,Inadequate monitoring,CLUST_ISOLATED_101,False
+MP-GRV-2026-0354,RC_07,Inefficient workflow,CLUST_007,True
+MP-GRV-2025-0355,RC_03,Infrastructure deterioration,CLUST_012,False
+MP-GRV-2025-0356,RC_07,Inefficient workflow,CLUST_ISOLATED_090,False
+MP-GRV-2025-0357,RC_09,Contractor performance issues,CLUST_003,False
+MP-GRV-2024-0358,RC_05,Equipment failure,CLUST_030,True
+MP-GRV-2025-0359,RC_09,Contractor performance issues,CLUST_003,False
+MP-GRV-2026-0360,RC_07,Inefficient workflow,CLUST_007,False
+MP-GRV-2025-0361,RC_05,Equipment failure,CLUST_017,False
+MP-GRV-2024-0362,RC_05,Equipment failure,CLUST_002,False
+MP-GRV-2026-0363,RC_01,Inadequate maintenance,CLUST_ISOLATED_114,False
+MP-GRV-2025-0364,RC_05,Equipment failure,CLUST_ISOLATED_128,False
+MP-GRV-2025-0365,RC_03,Infrastructure deterioration,CLUST_001,True
+MP-GRV-2025-0366,RC_08,Communication failures,CLUST_019,False
+MP-GRV-2025-0367,RC_08,Communication failures,CLUST_013,False
+MP-GRV-2025-0368,RC_01,Inadequate maintenance,CLUST_024,False
+MP-GRV-2024-0369,RC_05,Equipment failure,CLUST_030,True
+MP-GRV-2024-0370,RC_10,Inadequate monitoring,CLUST_018,True
+MP-GRV-2024-0371,RC_04,Poor quality inspection,CLUST_ISOLATED_011,False
+MP-GRV-2024-0372,RC_05,Equipment failure,CLUST_030,True
+MP-GRV-2025-0373,RC_02,Delayed administrative processing,CLUST_026,False
+MP-GRV-2025-0374,RC_02,Delayed administrative processing,CLUST_026,True
+MP-GRV-2025-0375,RC_10,Inadequate monitoring,CLUST_021,True
+MP-GRV-2026-0376,RC_01,Inadequate maintenance,CLUST_025,True
+MP-GRV-2024-0377,RC_09,Contractor performance issues,CLUST_016,False
+MP-GRV-2024-0378,RC_02,Delayed administrative processing,CLUST_005,True
+MP-GRV-2025-0379,RC_10,Inadequate monitoring,CLUST_ISOLATED_019,False
+MP-GRV-2024-0380,RC_10,Inadequate monitoring,CLUST_014,True
+MP-GRV-2026-0381,RC_10,Inadequate monitoring,CLUST_029,False
+MP-GRV-2024-0382,RC_04,Poor quality inspection,CLUST_031,True
+MP-GRV-2025-0383,RC_01,Inadequate maintenance,CLUST_024,True
+MP-GRV-2024-0384,RC_07,Inefficient workflow,CLUST_022,True
+MP-GRV-2025-0385,RC_01,Inadequate maintenance,CLUST_008,True
+MP-GRV-2026-0386,RC_10,Inadequate monitoring,CLUST_029,True
+MP-GRV-2025-0387,RC_08,Communication failures,CLUST_032,True
+MP-GRV-2025-0388,RC_05,Equipment failure,CLUST_006,True
+MP-GRV-2026-0389,RC_10,Inadequate monitoring,CLUST_ISOLATED_093,False
+MP-GRV-2024-0390,RC_02,Delayed administrative processing,CLUST_015,True
+MP-GRV-2024-0391,RC_04,Poor quality inspection,CLUST_031,True
+MP-GRV-2025-0392,RC_08,Communication failures,CLUST_013,False
+MP-GRV-2026-0393,RC_08,Communication failures,CLUST_032,True
+MP-GRV-2025-0394,RC_03,Infrastructure deterioration,CLUST_028,True
+MP-GRV-2024-0395,RC_06,Resource shortages,CLUST_009,True
+MP-GRV-2024-0396,RC_06,Resource shortages,CLUST_009,True
+MP-GRV-2026-0397,RC_04,Poor quality inspection,CLUST_010,False
+MP-GRV-2025-0398,RC_03,Infrastructure deterioration,CLUST_028,True
+MP-GRV-2026-0399,RC_10,Inadequate monitoring,CLUST_ISOLATED_077,False
+MP-GRV-2024-0400,RC_07,Inefficient workflow,CLUST_ISOLATED_010,False
+MP-GRV-2026-0401,RC_08,Communication failures,CLUST_032,True
+MP-GRV-2024-0402,RC_10,Inadequate monitoring,CLUST_014,False
+MP-GRV-2026-0403,RC_09,Contractor performance issues,CLUST_ISOLATED_129,False
+MP-GRV-2026-0404,RC_06,Resource shortages,CLUST_ISOLATED_132,False
+MP-GRV-2025-0405,RC_08,Communication failures,CLUST_013,True
+MP-GRV-2025-0406,RC_04,Poor quality inspection,CLUST_023,False
+MP-GRV-2026-0407,RC_05,Equipment failure,CLUST_ISOLATED_016,False
+MP-GRV-2025-0408,RC_08,Communication failures,CLUST_032,False
+MP-GRV-2025-0409,RC_09,Contractor performance issues,CLUST_027,True
+MP-GRV-2024-0410,RC_10,Inadequate monitoring,CLUST_018,True
+MP-GRV-2026-0411,RC_05,Equipment failure,CLUST_006,True
+MP-GRV-2025-0412,RC_10,Inadequate monitoring,CLUST_ISOLATED_083,False
+MP-GRV-2024-0413,RC_10,Inadequate monitoring,CLUST_ISOLATED_045,False
+MP-GRV-2025-0414,RC_06,Resource shortages,CLUST_020,True
+MP-GRV-2025-0415,RC_08,Communication failures,CLUST_013,True
+MP-GRV-2024-0416,RC_02,Delayed administrative processing,CLUST_015,True
+MP-GRV-2024-0417,RC_10,Inadequate monitoring,CLUST_018,False
+MP-GRV-2025-0418,RC_03,Infrastructure deterioration,CLUST_012,True
+MP-GRV-2026-0419,RC_01,Inadequate maintenance,CLUST_011,True
+MP-GRV-2026-0420,RC_08,Communication failures,CLUST_ISOLATED_023,False
+MP-GRV-2024-0421,RC_10,Inadequate monitoring,CLUST_ISOLATED_108,False
+MP-GRV-2025-0422,RC_09,Contractor performance issues,CLUST_027,True
+MP-GRV-2025-0423,RC_08,Communication failures,CLUST_019,False
+MP-GRV-2025-0424,RC_05,Equipment failure,CLUST_017,False
+MP-GRV-2025-0425,RC_06,Resource shortages,CLUST_ISOLATED_084,False
+MP-GRV-2024-0426,RC_10,Inadequate monitoring,CLUST_014,True
+MP-GRV-2025-0427,RC_09,Contractor performance issues,CLUST_027,True
+MP-GRV-2025-0428,RC_09,Contractor performance issues,CLUST_027,True
+MP-GRV-2024-0429,RC_05,Equipment failure,CLUST_030,False
+MP-GRV-2025-0430,RC_05,Equipment failure,CLUST_017,True
+MP-GRV-2024-0431,RC_02,Delayed administrative processing,CLUST_005,False
+MP-GRV-2025-0432,RC_05,Equipment failure,CLUST_006,False
+MP-GRV-2026-0433,RC_01,Inadequate maintenance,CLUST_ISOLATED_050,False
+MP-GRV-2024-0434,RC_08,Communication failures,CLUST_ISOLATED_007,False
+MP-GRV-2025-0435,RC_01,Inadequate maintenance,CLUST_008,False
+MP-GRV-2025-0436,RC_02,Delayed administrative processing,CLUST_026,True
+MP-GRV-2024-0437,RC_04,Poor quality inspection,CLUST_031,True
+MP-GRV-2025-0438,RC_01,Inadequate maintenance,CLUST_008,True
+MP-GRV-2025-0439,RC_05,Equipment failure,CLUST_ISOLATED_032,False
+MP-GRV-2025-0440,RC_04,Poor quality inspection,CLUST_023,False
+MP-GRV-2024-0441,RC_07,Inefficient workflow,CLUST_022,False
+MP-GRV-2025-0442,RC_02,Delayed administrative processing,CLUST_026,True
+MP-GRV-2025-0443,RC_02,Delayed administrative processing,CLUST_ISOLATED_062,False
+MP-GRV-2025-0444,RC_08,Communication failures,CLUST_019,True
+MP-GRV-2026-0445,RC_01,Inadequate maintenance,CLUST_025,False
+MP-GRV-2025-0446,RC_09,Contractor performance issues,CLUST_003,False
+MP-GRV-2026-0447,RC_01,Inadequate maintenance,CLUST_ISOLATED_009,False
+MP-GRV-2025-0448,RC_01,Inadequate maintenance,CLUST_024,False
+MP-GRV-2025-0449,RC_03,Infrastructure deterioration,CLUST_001,False
+MP-GRV-2024-0450,RC_07,Inefficient workflow,CLUST_022,True
+MP-GRV-2025-0451,RC_05,Equipment failure,CLUST_006,True
+MP-GRV-2025-0452,RC_04,Poor quality inspection,CLUST_023,False
+MP-GRV-2025-0453,RC_04,Poor quality inspection,CLUST_ISOLATED_123,False
+MP-GRV-2024-0454,RC_05,Equipment failure,CLUST_030,False
+MP-GRV-2026-0455,RC_01,Inadequate maintenance,CLUST_ISOLATED_105,False
+MP-GRV-2025-0456,RC_06,Resource shortages,CLUST_020,True
+MP-GRV-2026-0457,RC_01,Inadequate maintenance,CLUST_ISOLATED_089,False
+MP-GRV-2025-0458,RC_10,Inadequate monitoring,CLUST_ISOLATED_028,False
+MP-GRV-2025-0459,RC_05,Equipment failure,CLUST_006,False
+MP-GRV-2025-0460,RC_02,Delayed administrative processing,CLUST_026,True
+MP-GRV-2024-0461,RC_05,Equipment failure,CLUST_030,True
+MP-GRV-2025-0462,RC_10,Inadequate monitoring,CLUST_ISOLATED_061,False
+MP-GRV-2026-0463,RC_10,Inadequate monitoring,CLUST_029,False
+MP-GRV-2026-0464,RC_10,Inadequate monitoring,CLUST_ISOLATED_124,False
+MP-GRV-2024-0465,RC_10,Inadequate monitoring,CLUST_018,True
+MP-GRV-2024-0466,RC_06,Resource shortages,CLUST_ISOLATED_020,False
+MP-GRV-2024-0467,RC_02,Delayed administrative processing,CLUST_005,True
+MP-GRV-2024-0468,RC_02,Delayed administrative processing,CLUST_015,False
+MP-GRV-2026-0469,RC_08,Communication failures,CLUST_032,True
+MP-GRV-2024-0470,RC_06,Resource shortages,CLUST_009,False
+MP-GRV-2026-0471,RC_09,Contractor performance issues,CLUST_ISOLATED_033,False
+MP-GRV-2024-0472,RC_08,Communication failures,CLUST_ISOLATED_055,False
+MP-GRV-2025-0473,RC_06,Resource shortages,CLUST_020,True
+MP-GRV-2026-0474,RC_04,Poor quality inspection,CLUST_010,False
+MP-GRV-2025-0475,RC_05,Equipment failure,CLUST_017,True
+MP-GRV-2024-0476,RC_10,Inadequate monitoring,CLUST_ISOLATED_069,False
+MP-GRV-2025-0477,RC_05,Equipment failure,CLUST_006,False
+MP-GRV-2024-0478,RC_06,Resource shortages,CLUST_009,False
+MP-GRV-2024-0479,RC_06,Resource shortages,CLUST_009,False
+MP-GRV-2025-0480,RC_09,Contractor performance issues,CLUST_027,True
+MP-GRV-2026-0481,RC_01,Inadequate maintenance,CLUST_011,True
+MP-GRV-2025-0482,RC_10,Inadequate monitoring,CLUST_ISOLATED_125,False
+MP-GRV-2024-0483,RC_10,Inadequate monitoring,CLUST_018,True
+MP-GRV-2025-0484,RC_01,Inadequate maintenance,CLUST_ISOLATED_002,False
+MP-GRV-2026-0485,RC_10,Inadequate monitoring,CLUST_ISOLATED_013,False
+MP-GRV-2026-0486,RC_08,Communication failures,CLUST_032,True
+MP-GRV-2026-0487,RC_10,Inadequate monitoring,CLUST_ISOLATED_053,False
+MP-GRV-2026-0488,RC_05,Equipment failure,CLUST_006,True
+MP-GRV-2024-0489,RC_07,Inefficient workflow,CLUST_022,True
+MP-GRV-2025-0490,RC_01,Inadequate maintenance,CLUST_008,False
+MP-GRV-2024-0491,RC_10,Inadequate monitoring,CLUST_ISOLATED_092,False
+MP-GRV-2024-0492,RC_05,Equipment failure,CLUST_002,True
+MP-GRV-2024-0493,RC_02,Delayed administrative processing,CLUST_005,True
+MP-GRV-2025-0494,RC_08,Communication failures,CLUST_032,False
+MP-GRV-2024-0495,RC_09,Contractor performance issues,CLUST_016,True
+MP-GRV-2025-0496,RC_04,Poor quality inspection,CLUST_023,True
+MP-GRV-2026-0497,RC_01,Inadequate maintenance,CLUST_025,False
+MP-GRV-2025-0498,RC_08,Communication failures,CLUST_013,False
+MP-GRV-2025-0499,RC_07,Inefficient workflow,CLUST_ISOLATED_042,False
+MP-GRV-2025-0500,RC_02,Delayed administrative processing,CLUST_ISOLATED_126,False

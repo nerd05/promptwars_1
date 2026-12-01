@@ -1,0 +1,98 @@
+{
+  "dataset_name": "Synthetic Government Grievance Dataset (Madhya Pradesh)",
+  "is_synthetic": true,
+  "synthetic_disclaimer": "ALL RECORDS ARE ARTIFICIALLY GENERATED FOR RESEARCH AND SYSTEM BENCHMARKING. THEY DO NOT REPRESENT ACTUAL GOVERNMENT COMPLAINTS OR LIVING INDIVIDUALS.",
+  "project": "Grievance Root-Cause Intelligence and Repeat-Complaint Prevention (GRIP)",
+  "generation_timestamp": "2026-12-01T10:42:18.050708",
+  "random_seed": 42,
+  "total_records": 500,
+  "state": "Madhya Pradesh",
+  "country": "India",
+  "language": "English",
+  "date_range": {
+    "start": "2024-01-02",
+    "end": "2026-11-21"
+  },
+  "repeat_complaints": {
+    "count": 192,
+    "percentage": 38.4,
+    "target_range": "35% - 45%"
+  },
+  "departments_count": 8,
+  "districts_count": 8,
+  "root_causes_count": 10,
+  "clusters_count": 164,
+  "exact_duplicate_texts": 0,
+  "word_count_stats": {
+    "min": 11,
+    "mean": 23.5,
+    "max": 56
+  },
+  "department_distribution": {
+    "Municipal Corporation": 75,
+    "Public Health Engineering": 73,
+    "Electricity Department": 63,
+    "Social Welfare Department": 63,
+    "Public Works Department": 63,
+    "Revenue Department": 62,
+    "Food and Civil Supplies": 51,
+    "Public Transport Department": 50
+  },
+  "district_distribution": {
+    "Bhopal": 97,
+    "Indore": 89,
+    "Gwalior": 72,
+    "Rewa": 55,
+    "Ujjain": 53,
+    "Jabalpur": 53,
+    "Satna": 48,
+    "Sagar": 33
+  },
+  "root_cause_distribution": {
+    "Inadequate monitoring": 78,
+    "Inadequate maintenance": 63,
+    "Equipment failure": 54,
+    "Resource shortages": 52,
+    "Delayed administrative processing": 51,
+    "Poor quality inspection": 50,
+    "Contractor performance issues": 44,
+    "Communication failures": 42,
+    "Infrastructure deterioration": 35,
+    "Inefficient workflow": 31
+  },
+  "status_distribution": {
+    "Resolved": 282,
+    "Pending": 108,
+    "In Progress": 60,
+    "Reopened": 50
+  },
+  "avg_resolution_days_by_status": {
+    "Reopened": 13.4,
+    "Resolved": 17.74
+  },
+  "missing_values": {
+    "grievance_id": 0,
+    "complaint_text": 0,
+    "department": 0,
+    "category": 0,
+    "district": 0,
+    "locality": 6,
+    "submission_date": 0,
+    "resolution_date": 168,
+    "status": 0,
+    "resolution_remarks": 129,
+    "is_repeat_complaint": 0,
+    "root_cause_id": 0,
+    "root_cause_label": 0,
+    "cluster_id": 0,
+    "source_type": 11
+  },
+  "files_generated": [
+    "data/synthetic/model_input.csv",
+    "data/synthetic/ground_truth.csv",
+    "data/synthetic/complete_dataset.xlsx",
+    "data/synthetic/data_dictionary.md",
+    "data/synthetic/generation_metadata.json",
+    "data/synthetic/dataset_quality_report.md"
+  ]
+}
